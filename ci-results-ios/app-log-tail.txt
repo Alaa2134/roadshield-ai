@@ -1,0 +1,16 @@
+getpwuid_r did not find a match for uid 501
+Filtering the log data using "process == "RoadShieldAI""
+Timestamp               Ty Process[PID:TID]
+2026-12-05 21:03:05.034 A  RoadShieldAI[96337:3be9a] (RunningBoardServices) didChangeInheritances
+2026-12-05 21:03:18.806 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:03:18.808 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:03:18.809 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:03:23.825 Df RoadShieldAI[96337:3be69] [com.apple.KeyboardArbiter:Client] RX sceneBecameFocused:(null)
+2026-12-05 21:03:48.908 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:03:48.910 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:03:48.911 A  RoadShieldAI[96337:3be94] (Security) SecItemCopyMatching_ios
+2026-12-05 21:04:18.827 A  RoadShieldAI[96337:3be93] (Security) SecItemCopyMatching_ios
+2026-12-05 21:04:18.828 Df RoadShieldAI[96337:3be93] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-05 21:04:18.830 A  RoadShieldAI[96337:3be93] (Security) SecItemCopyMatching_ios
+2026-12-05 21:04:18.830 A  RoadShieldAI[96337:3be93] (Security) SecItemCopyMatching_ios
+Child process terminated with signal 15: Terminated
